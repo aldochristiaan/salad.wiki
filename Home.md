@@ -3,8 +3,8 @@ Welcome to the **salad** wiki!
 ## Platform
 
 **Android**
-- [Espresso Driver](https://github.com/aldochristiaan/salad/wiki/Espresso)
-- [UiAutomator2 Driver](https://github.com/aldochristiaan/salad/wiki/UiAutomator2)
+- [Espresso](https://github.com/aldochristiaan/salad/wiki/Espresso)
+- [UiAutomator2](https://github.com/aldochristiaan/salad/wiki/UiAutomator2)
 
 **IOS**
-- [XCUITest Driver](https://github.com/aldochristiaan/salad/wiki/XCUITest)
+- [XCUITest](https://github.com/aldochristiaan/salad/wiki/XCUITest)
